@@ -1,27 +1,50 @@
-<h1 align="center">Hi 👋, I'm Abhishek Payezhi Chegattil</h1>
-<h3 align="center">Obsessed Engineer</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="Abhishek Payezhi Chegattil. I build data platforms on Kubernetes, and then keep them running." src="assets/banner-light.svg" width="100%">
+</picture>
 
-- 📝 I regularly write articles on [https://medium.com/@abhishekpcnair](https://medium.com/@abhishekpcnair)
+I'm an AI and data engineer in Torino. Since 2022 I have worked for clients in telecom, energy, space and rail on observability, data lakes, ML platforms and LLM serving. Before that I did IoT data work in Bangalore, research at CNR in Rome, and an MSc in Trento.
 
-- 📫 How to reach me **abhishekp.cnair@gmail.com**
+**Website:** [abhishekpcnair.github.io/Portfolio](https://abhishekpcnair.github.io/Portfolio/) &nbsp;·&nbsp; **Email:** abhishekp.cnair@gmail.com &nbsp;·&nbsp; **LinkedIn:** [abhishek-payezhi-chegattil](https://www.linkedin.com/in/abhishek-payezhi-chegattil)
 
-### Blogs posts
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/abhishek-payezhi-chegattil" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="abhishek-payezhi-chegattil" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/abhishek" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="abhishek" height="30" width="40" /></a>
-<a href="https://medium.com/@abhishekpcnair" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@abhishekpcnair" height="30" width="40" /></a>
-<a href="https://www.topcoder.com/members/38123" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/topcoder.svg" alt="38123" height="30" width="40" /></a>
-</p>
+### Now building: [Keelson](https://github.com/abhishekpcnair/keelson)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://canvasjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="canvasjs" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://codeigniter.com" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/codeigniter.svg" alt="codeigniter" width="40" height="40"/> </a> <a href="https://couchdb.apache.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/0d6c64dbbf311879f7d563bfc3ccf559f9ed111c/icons/couchdb/couchdb-original.svg" alt="couchdb" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://grafana.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> <a href="https://hadoop.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_hadoop/apache_hadoop-icon.svg" alt="hadoop" width="40" height="40"/> </a> <a href="https://hive.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_hive/apache_hive-icon.svg" alt="hive" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kafka.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="kafka" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> </p>
+**GitOps-first Kubeflow.** It installs the official upstream manifests at a pinned release, with no forked templates and no forked images.
 
+```text
+values.yaml ─► JSON schema ─► one Helm chart ─► ArgoCD Applications ─► Kubeflow 26.10.0 (upstream)
+  you write      checks it       renders          sync in waves           installed and kept in sync
+```
 
-#### 🌐 Join Me on CoderLegion
+| | |
+|---|---|
+| **Releases** | `v0.1.0` → `v0.4.2` since late November 2026, `v0.5.0` on the way |
+| **Supply chain** | Signed charts, SLSA build provenance, SBOMs |
+| **Tested** | Every push to `main` installs it on Kind and runs a smoke test |
+| **Honest about gaps** | A public [verification ledger](https://abhishekpcnair.github.io/keelson/verification/) lists what has been tested and what has not |
 
-[![CoderLegion](https://coderlegion.com/cl_badge_logo1.png)](https://coderlegion.com/user/Payezhi+Chegattil+Abhishek) Check out my articles and community posts on [CoderLegion!](https://coderlegion.com/user/Payezhi+Chegattil+Abhishek)
+[Docs](https://abhishekpcnair.github.io/keelson/) · [Design doc](https://github.com/abhishekpcnair/keelson/blob/main/docs/design/0001-architecture.md) · [Quickstart on Kind](https://github.com/abhishekpcnair/keelson/blob/main/docs/quickstart-kind.md)
 
+**Also:** [Podr](https://github.com/abhishekpcnair/Podr) is a small CLI that reaps Kubernetes pods and jobs stuck in `Succeeded`, `Failed` or `Error`.
+
+---
+
+### Ledger
+
+| When | Where | What |
+|---|---|---|
+| 2023–24 | Telecom | Observability for hundreds of clusters. We swapped Thanos for CrateDB and went [from five services to two](https://abhishekpcnair.github.io/Portfolio/experience/observability-design.html). |
+| 2022– | Space · Offshore · Rail · Energy | Spark and Dask platforms on Kubernetes, Grafana with Keycloak SSO, data SDKs over MinIO and Trino, ETL |
+| 2022– | Appliances | LLM serving with BentoML and vLLM, plus a RAG chatbot |
+| 2020–21 | CNR, Rome | Research on predicting user actions from daily phone use |
+| 2017–20 | Bangalore | IoT automation that cut a fuel station's energy use by 27%, with Kafka, CrateDB and AWS |
+
+<sub>**Daily tools:** Kubernetes · ArgoCD · Helm · Istio · Prometheus · Grafana · CrateDB · MinIO · Trino · Spark · Kubeflow · Python &nbsp;·&nbsp; KCNA certified</sub>
+
+---
+
+### Writing
+
+Medium: [@abhishekpcnair](https://medium.com/@abhishekpcnair) · CoderLegion: [Payezhi Chegattil Abhishek](https://coderlegion.com/user/Payezhi+Chegattil+Abhishek)
